@@ -3,14 +3,30 @@ import { BrowserModule, provideClientHydration, withEventReplay } from '@angular
 
 import { AppRoutingModule } from './app-routing-module';
 import { App } from './app';
+import { Premier } from './premier/premier';
+import { Appareil } from './appareil/appareil';
+import { AppareilDashboard } from './appareil-dashboard/appareil-dashboard';
+import { AppareilDetail } from './appareil-detail/appareil-detail';
+import { Welcome } from './welcome/welcome';
+import { Contact } from './contact/contact';
+import { Authentif } from './authentif/authentif';
+import { FormsModule } from '@angular/forms';
 
 @NgModule({
   declarations: [
-    App
+    App,
+    Premier,
+    Appareil,
+    AppareilDashboard,
+    AppareilDetail,
+    Welcome,
+    Contact,
+    Authentif
   ],
   imports: [
     BrowserModule,
-    AppRoutingModule
+    AppRoutingModule,
+    FormsModule
   ],
   providers: [
     provideBrowserGlobalErrorListeners(),

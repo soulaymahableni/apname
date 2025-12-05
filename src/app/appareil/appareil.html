@@ -1,0 +1,44 @@
+<div class="card shadow-lg mb-3"
+     [ngClass]="{
+       'border-3 border-primary bg-light': appareilStatus === 'Allumé',
+       'border-3 border-dark bg-dark text-white': appareilStatus === 'Eteint'
+     }">
+
+  <div class="card-body">
+
+    <h4 class="card-title fw-bold text-center mb-3">
+      🔌 {{ appareilName }}
+    </h4>
+
+    <p class="text-center fs-5">
+      <strong>Statut :</strong>
+      <span [ngClass]="{
+        'text-primary': appareilStatus === 'Allumé',
+        'text-warning': appareilStatus === 'Eteint'
+      }">
+        {{ getStatus() }}
+      </span>
+    </p>
+
+    <div class="d-flex justify-content-center gap-2 mt-3">
+      <button class="btn btn-outline-primary px-3" (click)="onSwitchOn()">
+        Allumer 💡
+      </button>
+
+      <button class="btn btn-outline-warning px-3" (click)="onSwitchOff()">
+        Éteindre ❌
+      </button>
+
+      <a [routerLink]="['/appareils', index]" class="btn btn-outline-info px-3">
+        Détails 🔍
+      </a>
+    </div>
+
+    <div class="mt-3">
+      <input type="text"
+             class="form-control text-center"
+             [(ngModel)]="appareilName"
+             placeholder="Modifier le nom..." />
+    </div>
+  </div>
+</div>

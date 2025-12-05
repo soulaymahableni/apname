@@ -1,0 +1,55 @@
+/* Fond en dégradé */
+body {
+  background: linear-gradient(135deg, #8ec5fc, #e0c3fc);
+  min-height: 100vh;
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Carte centrale */
+.card-custom {
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+  transition: transform 0.2s;
+}
+
+.card-custom:hover {
+  transform: scale(1.01);
+}
+
+/* Titre */
+.title {
+  font-weight: 700;
+  color: #4a4a4a;
+}
+
+/* Style général des boutons */
+.btn-style {
+  padding: 10px 18px;
+  border-radius: 25px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Bouton allumer */
+.btn-on {
+  background-color: #4cd964;
+  color: white;
+}
+
+.btn-on:hover {
+  background-color: #38b953;
+}
+
+/* Bouton éteindre */
+.btn-off {
+  background-color: #ff3b30;
+  color: white;
+}
+
+.btn-off:hover {
+  background-color: #d92a22;
+}
